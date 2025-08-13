@@ -1,16 +1,45 @@
-# study_club_1
 
-A new Flutter project.
 
-## Getting Started
+<h1 align="center">📱 Flutter Study Club – Mobile Programming</h1>
+<p align="center">
+  Learn together, grow together, and build awesome apps together! 🚀
+</p>
 
-This project is a starting point for a Flutter application.
+<!-- Badges -->
+<p align="center">
+  <img src="https://img.shields.io/github/license/Pamungkas584/study_club" alt="License" />
+  <img src="https://img.shields.io/github/stars/Pamungkas584/study_club" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/Pamungkas584/study_club" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Pamungkas584/study_club" alt="Issues" />
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📖 About This Project  
+This repository is part of the **Mobile Programming Study Club with Flutter**.  
+Our goal is to explore and practice Flutter concepts by creating interactive and useful mobile applications.  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🎯 Features to Build  
+- ✅ Responsive and modern UI  
+- ✅ Multi-page navigation  
+- ✅ User interactions (input fields, buttons, etc.)  
+
+
+## 🛠️ Tech Stack  
+- **Flutter** 🐦 – Google’s modern UI framework  
+- **Dart** 💻 – Fast and flexible programming language  
+- **VS Code / Android Studio** – Development IDEs  
+- **Git & GitHub** – Collaboration and version control  
+
+## 🤝 Contribution
+Want to contribute? Here’s how:
+
+- Fork this repository
+- Create a new branch
+- Commit your changes
+- Open a Pull Request
+
+## 📌 Note
+This project is part of a learning journey — so feel free to experiment, break things, and discover new Flutter features!
+
+<p align="center"> Made with ❤️ using Flutter </p>
