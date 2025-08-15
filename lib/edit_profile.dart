@@ -105,11 +105,13 @@ class _MyHomePageState
   ) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Theme.of(
-          context,
-        ).colorScheme.inversePrimary,
+        centerTitle: true,
+        backgroundColor: Colors.deepOrange,
         title: Text(
           widget.title,
+          style: TextStyle(
+            color: Colors.white,
+          ),
         ),
       ),
       body: Padding(
@@ -213,12 +215,7 @@ class _MyHomePageState
               width: double.infinity,
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: const Color.fromARGB(
-                    255,
-                    63,
-                    198,
-                    239,
-                  ),
+                  backgroundColor: Colors.deepOrange,
                   padding: const EdgeInsets.symmetric(
                     vertical: 15,
                   ),

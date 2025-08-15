@@ -1,12 +1,24 @@
 import 'package:flutter/material.dart';
 
-class history
+class History
     extends
-        StatelessWidget {
-  const history({
+        StatefulWidget {
+  const History({
     super.key,
   });
 
+  @override
+  State<
+    History
+  >
+  createState() => _HistoryState();
+}
+
+class _HistoryState
+    extends
+        State<
+          History
+        > {
   @override
   Widget build(
     BuildContext context,
@@ -14,7 +26,7 @@ class history
     return Scaffold(
       appBar: AppBar(
         title: const Text(
-          "Judul Halaman",
+          "History",
         ),
         centerTitle: true,
         backgroundColor: Colors.blue,
@@ -35,10 +47,9 @@ class history
             ),
             ElevatedButton(
               onPressed: () {
-                // Aksi tombol
                 Navigator.pop(
                   context,
-                ); // Kembali ke halaman sebelumnya
+                );
               },
               child: const Text(
                 "Kembali",
@@ -47,9 +58,8 @@ class history
           ],
         ),
       ),
-
-      //navigasi
       bottomNavigationBar: BottomNavigationBar(
+        backgroundColor: Colors.blue,
         items: const [
           BottomNavigationBarItem(
             icon: Icon(
@@ -72,7 +82,7 @@ class history
         ],
         selectedItemColor: Colors.grey,
         unselectedItemColor: Colors.white,
-        currentIndex: 0,
+        currentIndex: 1,
         onTap:
             (
               index,
@@ -83,15 +93,13 @@ class history
                   context,
                   '/',
                 );
-                if (index ==
-                    1) {
-                  Navigator.popAndPushNamed(
-                    context,
-                    '/history',
-                  );
-                }
-              }
-              if (index ==
+              } else if (index ==
+                  1) {
+                Navigator.popAndPushNamed(
+                  context,
+                  '/history',
+                );
+              } else if (index ==
                   2) {
                 Navigator.popAndPushNamed(
                   context,

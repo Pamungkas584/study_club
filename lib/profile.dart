@@ -94,15 +94,14 @@ class ProfilePage
   ) {
     return Scaffold(
       appBar: AppBar(
+        centerTitle: true,
         title: const Text(
           'Profile',
+          style: TextStyle(
+            color: Colors.white,
+          ),
         ),
-        backgroundColor: const Color.fromARGB(
-          255,
-          63,
-          198,
-          239,
-        ),
+        backgroundColor: Colors.deepOrange,
       ),
       body: Padding(
         padding: const EdgeInsets.all(
@@ -171,6 +170,9 @@ class ProfilePage
               },
               child: const Text(
                 "Edit",
+                style: TextStyle(
+                  color: Colors.blue,
+                ),
               ),
             ),
           ],
@@ -198,8 +200,8 @@ class ProfilePage
             label: 'Profile',
           ),
         ],
-        selectedItemColor: Colors.grey,
-        unselectedItemColor: Colors.white,
+        selectedItemColor: Colors.deepOrange,
+        unselectedItemColor: Colors.grey,
         currentIndex: 2,
         onTap:
             (

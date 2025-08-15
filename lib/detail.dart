@@ -23,7 +23,7 @@ class detailProduk
     return Scaffold(
       backgroundColor: Colors.grey[100],
       appBar: AppBar(
-        backgroundColor: Colors.teal,
+        backgroundColor: Colors.deepOrange,
         title: const Text(
           "Detail Produk",
           style: TextStyle(
@@ -98,7 +98,7 @@ class detailProduk
                 style: const TextStyle(
                   fontSize: 20,
                   fontWeight: FontWeight.bold,
-                  color: Colors.teal,
+                  color: Colors.blue,
                 ),
               ),
             ),
@@ -153,7 +153,7 @@ class detailProduk
           height: 50,
           child: ElevatedButton(
             style: ElevatedButton.styleFrom(
-              backgroundColor: Colors.teal,
+              backgroundColor: Colors.deepOrange,
               shape: RoundedRectangleBorder(
                 borderRadius: BorderRadius.circular(
                   8,
@@ -164,6 +164,7 @@ class detailProduk
             child: const Text(
               "Beli Sekarang",
               style: TextStyle(
+                color: Colors.white,
                 fontSize: 18,
                 fontWeight: FontWeight.bold,
               ),

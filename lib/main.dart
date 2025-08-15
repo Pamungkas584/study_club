@@ -45,7 +45,7 @@ class MyApp
         '/history':
             (
               context,
-            ) => history(),
+            ) => History(),
       },
     );
   }
